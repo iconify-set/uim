@@ -54,7 +54,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | Author | [Iconscout](https://github.com/Iconscout/unicons) |
 | License | [Apache 2.0](https://github.com/Iconscout/unicons/blob/master/LICENSE) (`Apache-2.0`) |
 | Category | UI 24px |
-| Upstream version | 4.3.1 |
+| Upstream version | 4.4.0 |
 | Grid height | 24px |
 | Colors | Monotone (uses `currentColor`) |
 | Tags | Has Padding |
